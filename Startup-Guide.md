@@ -1,10 +1,12 @@
-Startup
-Created Friday, 18 November 2022
-
 Startup Guide
-1- Open MATLAB 
-2- Go to LocoD Folder
-3- In the command window, type LocoD and press Enter
+
+
+1. Open MATLAB 
+2. Go to the LocoD Folder
+3. In the command window, type LocoD and press Enter
+
+A window Similar to figure 1 will open.
+
  
 * Recording 
 	* Delsys
