@@ -50,8 +50,8 @@ You can use Seniam Atlas to find desired muscles.
  
 ## Offline Processing
 1. Press processing
-2. Load Signal
-3. Click remove bad rounds if you want to remove the rounds that you accidently marked a locomotion mode by fault
+2. Load Signal from [LocoD Repository](https://zenodo.org/record/7350561#.Y4-lVXbMI7d)
+3. Click remove bad rounds if you want to remove the rounds that you accidentally marked a locomotion mode by fault
 4. Select a subset of channels (Only if you don’t want to use all channels)
 5. Choose a filter for EMG and IMU (You can choose multiple filters). (Noth and 20-500 Hz)
 6. Data extraction amount before and after each hc and to (100 milliseconds after and 200 milliseconds before each gait phase)
