@@ -4,7 +4,7 @@ Software:
 * Statistics Toolbox for Discriminant Analysis
 
 If using Delsys
-* Delsys software Trigno is needed
+* Delsys software Trigno is needed : [Delsys Software]( https://delsys.com/downloads/INSTALLER/trignosdkserver_3-6-0.exe)
 
 
 Running on Mac
