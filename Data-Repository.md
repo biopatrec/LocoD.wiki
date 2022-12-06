@@ -8,5 +8,5 @@ IMUs were placed above the knee, below the knee, and on foot to get all the join
 
 Participants were instructed to ambulate between different terrain, such as stairs or ramps, with their sensorized legs. Different locomotion modes, including stair ascent, stair descent, ramp ascent, ramp descent, and level ground walking were selected as they are the most common movements in daily life.
 
-You can find the Data Repository here: [Repository](https://zenodo.org/deposit/7350561)
+You can find the Data Repository here: [Repository](https://zenodo.org/record/7350561#.Y49benbMI7c)
 
