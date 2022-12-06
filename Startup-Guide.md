@@ -5,7 +5,7 @@ Startup Guide
 2. Go to the LocoD Folder
 3. In the command window, type LocoD and press Enter
 
-A window Similar to figure 1 will open.
+A window Similar to the figure below will open.
 
 ![](https://github.com/biopatrec/LocoD/blob/main/Images/LocoD.png)
 
@@ -53,8 +53,8 @@ You can use Seniam Atlas to find desired muscles.
 2. Load Signal from [LocoD Repository](https://zenodo.org/record/7350561#.Y4-lVXbMI7d)
 3. Click remove bad rounds if you want to remove the rounds that you accidentally marked a locomotion mode by fault
 4. Select a subset of channels (Only if you don’t want to use all channels)
-5. Choose a filter for EMG and IMU (You can choose multiple filters). (Noth and 20-500 Hz)
-6. Data extraction amount before and after each hc and to (100 milliseconds after and 200 milliseconds before each gait phase)
+5. Choose a filter for EMG and IMU (You can choose multiple filters). (Notch and 20-500 Hz)
+6. Data extraction amount before and after each heel contact and toe off (100 milliseconds after and 200 milliseconds before each gait phase)
 7. Window length (200 milliseconds)
 8. Window increment (30 milliseconds)
 9. train, test, validation percentage (20 percent train and 80 percent test)
@@ -70,7 +70,7 @@ You can use Seniam Atlas to find desired muscles.
 
 ## Load Signal
 1. Press Load Signal
-2.the  From menu choose load
+2. From menu choose load
 3. Load desired signal
 4. You can scroll through it and c b the amount of scrolling steps in the text box
  
