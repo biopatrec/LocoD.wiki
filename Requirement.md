@@ -1,7 +1,9 @@
 Software: 
 * Matlab R2021b
-* Data Acquisition Toolbox for recordings
-* Statistics Toolbox for Discriminant Analysis
+* Control System Toolbox
+* Signal Processing Toolbox
+* Statistics and Machine Learning Toolbox
+* System identification Toolbox
 
 If using Delsys
 * Delsys software Trigno is needed : [Delsys Software]( https://delsys.com/downloads/INSTALLER/trignosdkserver_3-6-0.exe)
