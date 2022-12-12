@@ -11,6 +11,8 @@ A window Similar to the figure below will open.
 
 ## Recording 
 
+!!You can also watch this video : [Recording signal with LocoD](Video/LocoDRecording.mp4)
+
 To start recording, press record.
 
 A window similar to Figure 2 will open.
