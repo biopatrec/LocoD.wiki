@@ -11,7 +11,7 @@ A window Similar to the figure below will open.
 
 ## Recording 
 
-!!You can also watch this video : [Recording signal with LocoD](https://github.com/biopatrec/LocoD/Video/LocoDRecording.mp4)
+!!You can also watch this video : [Recording signal with LocoD](https://github.com/biopatrec/LocoD/blob/main/Video/LocoDProcessing.mp4)
 
 To start recording, press record.
 
